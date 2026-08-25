@@ -1,0 +1,2 @@
+2026-08-24 23:55:50 | INFO     | __main__:download_markdown:90 - 开始下载 MinerU 解析结果 ZIP 包: https://cdn-mineru.openxlab.org.cn/pdf/2026-08-24/bc57e56e-547d-4c25-9c8d-e2bfeadd1f6b.zip
+2026-08-24 23:55:51 | INFO     | __main__:download_markdown:113 - MinerU 解析结果 ZIP 包下载完成: /var/folders/dc/t2rb5wh94cv3qwj60f527w700000gn/T/temp_files_pf9btrjabc57e56e-547d-4c25-9c8d-e2bfeadd1f6b.zip

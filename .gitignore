@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# Virtual environments
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+
+temp_files/
